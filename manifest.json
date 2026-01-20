@@ -1,5 +1,5 @@
 {
-    "name": "palette.kevinfeyder",
+    "name": "palette.alaskalinuxuser",
     "description": "A game about arranging colors",
     "architecture": "all",
     "title": "Chromatic",
@@ -9,7 +9,7 @@
             "desktop": "Platte.desktop"
         }
     },
-    "version": "0.3",
-    "maintainer": "Kevin Feyder <kevinfeyder@gmail.com>",
-    "framework": "ubuntu-sdk-15.04"
+    "version": "0.4",
+    "maintainer": "Alaskalinuxuser <alaskalinuxuser@fastmail.com>",
+    "framework": "@CLICK_FRAMEWORK@"
 }
